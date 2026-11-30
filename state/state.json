@@ -1,24 +1,11 @@
 {
  "extra": {
-  "last_slot": 1796014500,
-  "last_slot_lag_s": 33,
-  "last_slot_run": "8ac88fa721"
+  "last_slot": 1796014800,
+  "last_slot_lag_s": 75,
+  "last_slot_run": "7e02fe207f"
  },
- "run_id": "8ac88fa721",
+ "run_id": "7e02fe207f",
  "runs": [
-  {
-   "alert_action": "none",
-   "bias": "NONE",
-   "fetched": false,
-   "in_session": false,
-   "notes": [
-    "outside session window (or market closed): no fetch, record only"
-   ],
-   "run_id": "7cdf4b0b29",
-   "started_at": "2026-11-28T19:40:49.468026+00:00",
-   "state": "SKIPPED",
-   "validation": {}
-  },
   {
    "alert_action": "none",
    "bias": "NONE",
@@ -5226,6 +5213,20 @@
     "1h": "XAU/USD@1h: 32/33 candles forming dropped=1 age=3333s fresh=True",
     "5m": "XAU/USD@5m: 60/60 candles age=33s fresh=True"
    }
+  },
+  {
+   "alert_action": "paper",
+   "bias": "UP",
+   "fetched": true,
+   "in_session": true,
+   "notes": [],
+   "run_id": "7e02fe207f",
+   "started_at": "2026-11-30T05:01:15.228978+00:00",
+   "state": "SETUP_QUALIFIED",
+   "validation": {
+    "1h": "XAU/USD@1h: 33/33 candles age=75s fresh=True",
+    "5m": "XAU/USD@5m: 60/60 candles age=75s fresh=True"
+   }
   }
  ],
  "schema": 1,
@@ -5250,19 +5251,30 @@
     "setup_id": "7343e45e4711",
     "setup_type": "pullback_continuation",
     "status": "sent"
+   },
+   {
+    "direction": "UP",
+    "error": "paper",
+    "message_id": null,
+    "reserved_at": "2026-11-30T05:01:15.348367+00:00",
+    "sent_at": "2026-11-30T05:01:15.348367+00:00",
+    "setup_id": "04e6a98a3ec6",
+    "setup_type": "pullback_continuation",
+    "status": "sent"
    }
   ],
   "consecutive_data_failures": 0,
   "failure_alert_sent_for": [],
-  "last_sent_at": "2026-11-30T04:35:39.705039+00:00",
+  "last_sent_at": "2026-11-30T05:01:15.348367+00:00",
   "seen_setup_ids": [
    "3de7464ae8c0",
    "e7db1a14253f",
    "df73e6a03930",
    "57280afdf0d5",
-   "7343e45e4711"
+   "7343e45e4711",
+   "04e6a98a3ec6"
   ],
   "session_date": "2026-11-30"
  },
- "updated_at": "2026-11-30T04:55:33.866940+00:00"
+ "updated_at": "2026-11-30T05:01:15.877293+00:00"
 }
