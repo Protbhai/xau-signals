@@ -4,21 +4,8 @@
   "last_slot_lag_s": 46,
   "last_slot_run": "fe03bb8739"
  },
- "run_id": "57f760f2eb",
+ "run_id": "49b53cc8ec",
  "runs": [
-  {
-   "alert_action": "none",
-   "bias": "NONE",
-   "fetched": false,
-   "in_session": false,
-   "notes": [
-    "outside session window (or market closed): no fetch, record only"
-   ],
-   "run_id": "bf3263dd26",
-   "started_at": "2026-12-03T09:31:02.382081+00:00",
-   "state": "SKIPPED",
-   "validation": {}
-  },
   {
    "alert_action": "none",
    "bias": "NONE",
@@ -5280,41 +5267,29 @@
    "started_at": "2026-12-04T18:25:36.725903+00:00",
    "state": "SKIPPED",
    "validation": {}
+  },
+  {
+   "alert_action": "none",
+   "bias": "NONE",
+   "fetched": false,
+   "in_session": false,
+   "notes": [
+    "outside session window (or market closed): no fetch, record only"
+   ],
+   "run_id": "49b53cc8ec",
+   "started_at": "2026-12-04T18:31:07.065623+00:00",
+   "state": "SKIPPED",
+   "validation": {}
   }
  ],
  "schema": 1,
  "session": {
-  "alerts": [
-   {
-    "direction": "DOWN",
-    "error": "paper",
-    "message_id": null,
-    "reserved_at": "2026-12-04T08:50:47.878759+00:00",
-    "sent_at": "2026-12-04T08:50:47.878759+00:00",
-    "setup_id": "8aadec7299c0",
-    "setup_type": "pullback_continuation",
-    "status": "sent"
-   },
-   {
-    "direction": "DOWN",
-    "error": "paper",
-    "message_id": null,
-    "reserved_at": "2026-12-04T09:10:54.678827+00:00",
-    "sent_at": "2026-12-04T09:10:54.678827+00:00",
-    "setup_id": "296ce7a2414b",
-    "setup_type": "pullback_continuation",
-    "status": "sent"
-   }
-  ],
+  "alerts": [],
   "consecutive_data_failures": 0,
   "failure_alert_sent_for": [],
-  "last_sent_at": "2026-12-04T09:10:54.678827+00:00",
-  "seen_setup_ids": [
-   "8aadec7299c0",
-   "d85d7c9344b9",
-   "296ce7a2414b"
-  ],
-  "session_date": "2026-12-04"
+  "last_sent_at": null,
+  "seen_setup_ids": [],
+  "session_date": "2026-12-05"
  },
- "updated_at": "2026-12-04T18:25:36.726807+00:00"
+ "updated_at": "2026-12-04T18:31:07.066487+00:00"
 }
