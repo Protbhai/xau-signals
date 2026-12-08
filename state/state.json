@@ -1,24 +1,11 @@
 {
  "extra": {
-  "last_slot": 1796706000,
-  "last_slot_lag_s": 74,
-  "last_slot_run": "759008abdc"
+  "last_slot": 1796706300,
+  "last_slot_lag_s": 35,
+  "last_slot_run": "093028a7b7"
  },
- "run_id": "759008abdc",
+ "run_id": "093028a7b7",
  "runs": [
-  {
-   "alert_action": "none",
-   "bias": "NONE",
-   "fetched": false,
-   "in_session": false,
-   "notes": [
-    "outside session window (or market closed): no fetch, record only"
-   ],
-   "run_id": "e47d4fb545",
-   "started_at": "2026-12-06T19:45:42.310061+00:00",
-   "state": "SKIPPED",
-   "validation": {}
-  },
   {
    "alert_action": "none",
    "bias": "NONE",
@@ -5302,6 +5289,20 @@
     "1h": "XAU/USD@1h: 33/33 candles age=74s fresh=True",
     "5m": "XAU/USD@5m: 60/60 candles age=74s fresh=True"
    }
+  },
+  {
+   "alert_action": "paper",
+   "bias": "UP",
+   "fetched": true,
+   "in_session": true,
+   "notes": [],
+   "run_id": "093028a7b7",
+   "started_at": "2026-12-08T05:05:35.079645+00:00",
+   "state": "SETUP_QUALIFIED",
+   "validation": {
+    "1h": "XAU/USD@1h: 32/33 candles forming dropped=1 age=335s fresh=True",
+    "5m": "XAU/USD@5m: 60/60 candles age=35s fresh=True"
+   }
   }
  ],
  "schema": 1,
@@ -5316,17 +5317,28 @@
     "setup_id": "0860549cbe09",
     "setup_type": "pullback_continuation",
     "status": "sent"
+   },
+   {
+    "direction": "UP",
+    "error": "paper",
+    "message_id": null,
+    "reserved_at": "2026-12-08T05:05:35.281255+00:00",
+    "sent_at": "2026-12-08T05:05:35.281255+00:00",
+    "setup_id": "0007743d6a3f",
+    "setup_type": "pullback_continuation",
+    "status": "sent"
    }
   ],
   "consecutive_data_failures": 0,
   "failure_alert_sent_for": [],
-  "last_sent_at": "2026-12-08T03:31:03.630710+00:00",
+  "last_sent_at": "2026-12-08T05:05:35.281255+00:00",
   "seen_setup_ids": [
    "7da1f735a1f1",
    "0860549cbe09",
-   "2815ef0f3b9d"
+   "2815ef0f3b9d",
+   "0007743d6a3f"
   ],
   "session_date": "2026-12-08"
  },
- "updated_at": "2026-12-08T05:01:15.136153+00:00"
+ "updated_at": "2026-12-08T05:05:35.876978+00:00"
 }
