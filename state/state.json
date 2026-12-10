@@ -1,24 +1,11 @@
 {
  "extra": {
-  "last_slot": 1796879700,
-  "last_slot_lag_s": 43,
-  "last_slot_run": "f9bf2c9d0d"
+  "last_slot": 1796880000,
+  "last_slot_lag_s": 55,
+  "last_slot_run": "050271fa05"
  },
- "run_id": "f9bf2c9d0d",
+ "run_id": "050271fa05",
  "runs": [
-  {
-   "alert_action": "none",
-   "bias": "NONE",
-   "fetched": false,
-   "in_session": false,
-   "notes": [
-    "outside session window (or market closed): no fetch, record only"
-   ],
-   "run_id": "3b6b3bed48",
-   "started_at": "2026-12-08T20:20:45.967216+00:00",
-   "state": "SKIPPED",
-   "validation": {}
-  },
   {
    "alert_action": "none",
    "bias": "NONE",
@@ -5305,16 +5292,29 @@
     "1h": "XAU/USD@1h: 32/33 candles forming dropped=1 age=943s fresh=True",
     "5m": "XAU/USD@5m: 60/60 candles age=43s fresh=True"
    }
+  },
+  {
+   "alert_action": "none",
+   "bias": "NONE",
+   "fetched": false,
+   "in_session": true,
+   "notes": [
+    "fetch/validate error: twelvedata request failed: ReadTimeout"
+   ],
+   "run_id": "050271fa05",
+   "started_at": "2026-12-10T05:20:55.701778+00:00",
+   "state": "DATA_UNAVAILABLE",
+   "validation": {}
   }
  ],
  "schema": 1,
  "session": {
   "alerts": [],
-  "consecutive_data_failures": 0,
+  "consecutive_data_failures": 1,
   "failure_alert_sent_for": [],
   "last_sent_at": null,
   "seen_setup_ids": [],
   "session_date": "2026-12-10"
  },
- "updated_at": "2026-12-10T05:15:43.178529+00:00"
+ "updated_at": "2026-12-10T05:21:10.749070+00:00"
 }
