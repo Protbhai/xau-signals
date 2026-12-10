@@ -1,24 +1,11 @@
 {
  "extra": {
-  "last_slot": 1796881500,
-  "last_slot_lag_s": 43,
-  "last_slot_run": "c88d6470f5"
+  "last_slot": 1796881800,
+  "last_slot_lag_s": 44,
+  "last_slot_run": "43f6cd3bac"
  },
- "run_id": "c88d6470f5",
+ "run_id": "43f6cd3bac",
  "runs": [
-  {
-   "alert_action": "none",
-   "bias": "NONE",
-   "fetched": false,
-   "in_session": false,
-   "notes": [
-    "outside session window (or market closed): no fetch, record only"
-   ],
-   "run_id": "3fb0c70edc",
-   "started_at": "2026-12-08T20:50:43.796861+00:00",
-   "state": "SKIPPED",
-   "validation": {}
-  },
   {
    "alert_action": "none",
    "bias": "NONE",
@@ -5306,12 +5293,25 @@
    "started_at": "2026-12-10T05:45:43.022524+00:00",
    "state": "DATA_UNAVAILABLE",
    "validation": {}
+  },
+  {
+   "alert_action": "none",
+   "bias": "NONE",
+   "fetched": false,
+   "in_session": true,
+   "notes": [
+    "fetch/validate error: twelvedata error: Quota API is not available"
+   ],
+   "run_id": "43f6cd3bac",
+   "started_at": "2026-12-10T05:50:44.827271+00:00",
+   "state": "DATA_UNAVAILABLE",
+   "validation": {}
   }
  ],
  "schema": 1,
  "session": {
   "alerts": [],
-  "consecutive_data_failures": 6,
+  "consecutive_data_failures": 7,
   "failure_alert_sent_for": [
    "data"
   ],
@@ -5319,5 +5319,5 @@
   "seen_setup_ids": [],
   "session_date": "2026-12-10"
  },
- "updated_at": "2026-12-10T05:45:43.102814+00:00"
+ "updated_at": "2026-12-10T05:50:45.005542+00:00"
 }
