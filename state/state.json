@@ -4,21 +4,8 @@
   "last_slot_lag_s": 37,
   "last_slot_run": "06e2e827e0"
  },
- "run_id": "a97f02fc14",
+ "run_id": "fc82db6f9a",
  "runs": [
-  {
-   "alert_action": "none",
-   "bias": "NONE",
-   "fetched": false,
-   "in_session": true,
-   "notes": [
-    "fetch/validate error: twelvedata request failed: ReadTimeout"
-   ],
-   "run_id": "97afe8b11e",
-   "started_at": "2026-12-10T05:25:46.953993+00:00",
-   "state": "DATA_UNAVAILABLE",
-   "validation": {}
-  },
   {
    "alert_action": "none",
    "bias": "NONE",
@@ -5322,6 +5309,19 @@
    "started_at": "2026-12-11T14:35:32.620645+00:00",
    "state": "SKIPPED",
    "validation": {}
+  },
+  {
+   "alert_action": "none",
+   "bias": "NONE",
+   "fetched": false,
+   "in_session": false,
+   "notes": [
+    "outside session window (or market closed): no fetch, record only"
+   ],
+   "run_id": "fc82db6f9a",
+   "started_at": "2026-12-11T14:40:42.548997+00:00",
+   "state": "SKIPPED",
+   "validation": {}
   }
  ],
  "schema": 1,
@@ -5370,5 +5370,5 @@
   ],
   "session_date": "2026-12-11"
  },
- "updated_at": "2026-12-11T14:35:32.621542+00:00"
+ "updated_at": "2026-12-11T14:40:42.550007+00:00"
 }
