@@ -4,22 +4,8 @@
   "last_slot_lag_s": 41,
   "last_slot_run": "b175c76df5"
  },
- "run_id": "f4b39c37d3",
+ "run_id": "49ac53deba",
  "runs": [
-  {
-   "alert_action": "none",
-   "bias": "DOWN",
-   "fetched": true,
-   "in_session": true,
-   "notes": [],
-   "run_id": "8d26754f1a",
-   "started_at": "2026-12-14T09:20:41.322900+00:00",
-   "state": "SETUP_FORMING",
-   "validation": {
-    "1h": "XAU/USD@1h: 32/33 candles forming dropped=1 age=1241s fresh=True",
-    "5m": "XAU/USD@5m: 60/60 candles age=41s fresh=True"
-   }
-  },
   {
    "alert_action": "none",
    "bias": "DOWN",
@@ -5282,54 +5268,29 @@
    "started_at": "2026-12-15T18:25:31.544063+00:00",
    "state": "SKIPPED",
    "validation": {}
+  },
+  {
+   "alert_action": "none",
+   "bias": "NONE",
+   "fetched": false,
+   "in_session": false,
+   "notes": [
+    "outside session window (or market closed): no fetch, record only"
+   ],
+   "run_id": "49ac53deba",
+   "started_at": "2026-12-15T18:31:10.873516+00:00",
+   "state": "SKIPPED",
+   "validation": {}
   }
  ],
  "schema": 1,
  "session": {
-  "alerts": [
-   {
-    "direction": "UP",
-    "error": "paper",
-    "message_id": null,
-    "reserved_at": "2026-12-15T06:35:33.705340+00:00",
-    "sent_at": "2026-12-15T06:35:33.705340+00:00",
-    "setup_id": "ec98cae81f7f",
-    "setup_type": "pullback_continuation",
-    "status": "sent"
-   },
-   {
-    "direction": "UP",
-    "error": "paper",
-    "message_id": null,
-    "reserved_at": "2026-12-15T07:01:19.430722+00:00",
-    "sent_at": "2026-12-15T07:01:19.430722+00:00",
-    "setup_id": "f950e09b7431",
-    "setup_type": "pullback_continuation",
-    "status": "sent"
-   },
-   {
-    "direction": "UP",
-    "error": "paper",
-    "message_id": null,
-    "reserved_at": "2026-12-15T08:31:11.386911+00:00",
-    "sent_at": "2026-12-15T08:31:11.386911+00:00",
-    "setup_id": "a9e27216c63d",
-    "setup_type": "pullback_continuation",
-    "status": "sent"
-   }
-  ],
+  "alerts": [],
   "consecutive_data_failures": 0,
   "failure_alert_sent_for": [],
-  "last_sent_at": "2026-12-15T08:31:11.386911+00:00",
-  "seen_setup_ids": [
-   "ec98cae81f7f",
-   "7b66704e5ca4",
-   "f950e09b7431",
-   "8b3db02eac38",
-   "a9e27216c63d",
-   "5af0abc0242a"
-  ],
-  "session_date": "2026-12-15"
+  "last_sent_at": null,
+  "seen_setup_ids": [],
+  "session_date": "2026-12-16"
  },
- "updated_at": "2026-12-15T18:25:31.544741+00:00"
+ "updated_at": "2026-12-15T18:31:10.874185+00:00"
 }
