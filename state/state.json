@@ -1,24 +1,11 @@
 {
  "extra": {
-  "last_slot": 1797926100,
-  "last_slot_lag_s": 38,
-  "last_slot_run": "a9d9bbaecc"
+  "last_slot": 1797926400,
+  "last_slot_lag_s": 73,
+  "last_slot_run": "7b35c3e587"
  },
- "run_id": "a9d9bbaecc",
+ "run_id": "7b35c3e587",
  "runs": [
-  {
-   "alert_action": "none",
-   "bias": "NONE",
-   "fetched": false,
-   "in_session": false,
-   "notes": [
-    "outside session window (or market closed): no fetch, record only"
-   ],
-   "run_id": "f071a70517",
-   "started_at": "2026-12-20T21:35:35.788346+00:00",
-   "state": "SKIPPED",
-   "validation": {}
-  },
   {
    "alert_action": "none",
    "bias": "NONE",
@@ -5337,6 +5324,20 @@
     "1h": "XAU/USD@1h: 32/33 candles forming dropped=1 age=3338s fresh=True",
     "5m": "XAU/USD@5m: 60/60 candles age=38s fresh=True"
    }
+  },
+  {
+   "alert_action": "none",
+   "bias": "DOWN",
+   "fetched": true,
+   "in_session": true,
+   "notes": [],
+   "run_id": "7b35c3e587",
+   "started_at": "2026-12-22T08:01:13.947658+00:00",
+   "state": "SETUP_FORMING",
+   "validation": {
+    "1h": "XAU/USD@1h: 33/33 candles age=73s fresh=True",
+    "5m": "XAU/USD@5m: 60/60 candles age=73s fresh=True"
+   }
   }
  ],
  "schema": 1,
@@ -5388,5 +5389,5 @@
   ],
   "session_date": "2026-12-22"
  },
- "updated_at": "2026-12-22T07:55:38.580658+00:00"
+ "updated_at": "2026-12-22T08:01:14.054165+00:00"
 }
