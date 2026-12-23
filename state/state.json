@@ -4,21 +4,8 @@
   "last_slot_lag_s": 37,
   "last_slot_run": "3522fce404"
  },
- "run_id": "790264c67c",
+ "run_id": "ef41a3f5b0",
  "runs": [
-  {
-   "alert_action": "none",
-   "bias": "NONE",
-   "fetched": false,
-   "in_session": false,
-   "notes": [
-    "outside session window (or market closed): no fetch, record only"
-   ],
-   "run_id": "18d7b6b32b",
-   "started_at": "2026-12-22T09:35:39.559651+00:00",
-   "state": "SKIPPED",
-   "validation": {}
-  },
   {
    "alert_action": "none",
    "bias": "NONE",
@@ -5280,41 +5267,29 @@
    "started_at": "2026-12-23T18:25:36.275136+00:00",
    "state": "SKIPPED",
    "validation": {}
+  },
+  {
+   "alert_action": "none",
+   "bias": "NONE",
+   "fetched": false,
+   "in_session": false,
+   "notes": [
+    "outside session window (or market closed): no fetch, record only"
+   ],
+   "run_id": "ef41a3f5b0",
+   "started_at": "2026-12-23T18:31:07.382190+00:00",
+   "state": "SKIPPED",
+   "validation": {}
   }
  ],
  "schema": 1,
  "session": {
-  "alerts": [
-   {
-    "direction": "UP",
-    "error": "paper",
-    "message_id": null,
-    "reserved_at": "2026-12-23T08:31:04.544403+00:00",
-    "sent_at": "2026-12-23T08:31:04.544403+00:00",
-    "setup_id": "7fd41eb5786d",
-    "setup_type": "pullback_continuation",
-    "status": "sent"
-   },
-   {
-    "direction": "UP",
-    "error": "paper",
-    "message_id": null,
-    "reserved_at": "2026-12-23T09:05:59.981041+00:00",
-    "sent_at": "2026-12-23T09:05:59.981041+00:00",
-    "setup_id": "0606c30263a9",
-    "setup_type": "pullback_continuation",
-    "status": "sent"
-   }
-  ],
+  "alerts": [],
   "consecutive_data_failures": 0,
   "failure_alert_sent_for": [],
-  "last_sent_at": "2026-12-23T09:05:59.981041+00:00",
-  "seen_setup_ids": [
-   "7fd41eb5786d",
-   "91f3cd6ad999",
-   "0606c30263a9"
-  ],
-  "session_date": "2026-12-23"
+  "last_sent_at": null,
+  "seen_setup_ids": [],
+  "session_date": "2026-12-24"
  },
- "updated_at": "2026-12-23T18:25:36.275877+00:00"
+ "updated_at": "2026-12-23T18:31:07.383150+00:00"
 }
