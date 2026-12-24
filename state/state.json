@@ -4,21 +4,8 @@
   "last_slot_lag_s": 36,
   "last_slot_run": "011249bfd7"
  },
- "run_id": "8a295dfe83",
+ "run_id": "4c00f36f77",
  "runs": [
-  {
-   "alert_action": "none",
-   "bias": "NONE",
-   "fetched": false,
-   "in_session": false,
-   "notes": [
-    "outside session window (or market closed): no fetch, record only"
-   ],
-   "run_id": "c56bb64c42",
-   "started_at": "2026-12-23T09:35:49.271308+00:00",
-   "state": "SKIPPED",
-   "validation": {}
-  },
   {
    "alert_action": "none",
    "bias": "NONE",
@@ -5280,59 +5267,29 @@
    "started_at": "2026-12-24T18:25:37.623361+00:00",
    "state": "SKIPPED",
    "validation": {}
+  },
+  {
+   "alert_action": "none",
+   "bias": "NONE",
+   "fetched": false,
+   "in_session": false,
+   "notes": [
+    "outside session window (or market closed): no fetch, record only"
+   ],
+   "run_id": "4c00f36f77",
+   "started_at": "2026-12-24T18:31:04.856368+00:00",
+   "state": "SKIPPED",
+   "validation": {}
   }
  ],
  "schema": 1,
  "session": {
-  "alerts": [
-   {
-    "direction": "UP",
-    "error": "paper",
-    "message_id": null,
-    "reserved_at": "2026-12-24T03:31:07.600734+00:00",
-    "sent_at": "2026-12-24T03:31:07.600734+00:00",
-    "setup_id": "0d4dc87eea36",
-    "setup_type": "pullback_continuation",
-    "status": "sent"
-   },
-   {
-    "direction": "UP",
-    "error": "paper",
-    "message_id": null,
-    "reserved_at": "2026-12-24T05:40:40.434756+00:00",
-    "sent_at": "2026-12-24T05:40:40.434756+00:00",
-    "setup_id": "c7d3617f1d12",
-    "setup_type": "pullback_continuation",
-    "status": "sent"
-   },
-   {
-    "direction": "UP",
-    "error": "paper",
-    "message_id": null,
-    "reserved_at": "2026-12-24T07:20:44.793944+00:00",
-    "sent_at": "2026-12-24T07:20:44.793944+00:00",
-    "setup_id": "01bd2ea92508",
-    "setup_type": "pullback_continuation",
-    "status": "sent"
-   }
-  ],
+  "alerts": [],
   "consecutive_data_failures": 0,
   "failure_alert_sent_for": [],
-  "last_sent_at": "2026-12-24T07:20:44.793944+00:00",
-  "seen_setup_ids": [
-   "5137ec4f6e8f",
-   "0d4dc87eea36",
-   "c7d3617f1d12",
-   "01bd2ea92508",
-   "b7eaf6092309",
-   "93abbbaeb749",
-   "c3f7c0de817c",
-   "4db414d2d9d8",
-   "bd0333c0ea2c",
-   "88e5561d3b61",
-   "68cdca9ac19d"
-  ],
-  "session_date": "2026-12-24"
+  "last_sent_at": null,
+  "seen_setup_ids": [],
+  "session_date": "2026-12-25"
  },
- "updated_at": "2026-12-24T18:25:37.624236+00:00"
+ "updated_at": "2026-12-24T18:31:04.857308+00:00"
 }
