@@ -1,24 +1,11 @@
 {
  "extra": {
-  "last_slot": 1798523700,
-  "last_slot_lag_s": 39,
-  "last_slot_run": "aa917b5615"
+  "last_slot": 1798524000,
+  "last_slot_lag_s": 73,
+  "last_slot_run": "098ea37dfd"
  },
- "run_id": "aa917b5615",
+ "run_id": "098ea37dfd",
  "runs": [
-  {
-   "alert_action": "none",
-   "bias": "NONE",
-   "fetched": false,
-   "in_session": false,
-   "notes": [
-    "outside session window (or market closed): no fetch, record only"
-   ],
-   "run_id": "6fcac6ffa2",
-   "started_at": "2026-12-27T20:25:40.994669+00:00",
-   "state": "SKIPPED",
-   "validation": {}
-  },
   {
    "alert_action": "none",
    "bias": "NONE",
@@ -5313,6 +5300,20 @@
     "1h": "XAU/USD@1h: 32/33 candles forming dropped=1 age=3339s fresh=True",
     "5m": "XAU/USD@5m: 60/60 candles age=39s fresh=True"
    }
+  },
+  {
+   "alert_action": "paper",
+   "bias": "UP",
+   "fetched": true,
+   "in_session": true,
+   "notes": [],
+   "run_id": "098ea37dfd",
+   "started_at": "2026-12-29T06:01:13.497098+00:00",
+   "state": "SETUP_QUALIFIED",
+   "validation": {
+    "1h": "XAU/USD@1h: 33/33 candles age=73s fresh=True",
+    "5m": "XAU/USD@5m: 60/60 candles age=73s fresh=True"
+   }
   }
  ],
  "schema": 1,
@@ -5337,18 +5338,29 @@
     "setup_id": "438b89f071de",
     "setup_type": "pullback_continuation",
     "status": "sent"
+   },
+   {
+    "direction": "UP",
+    "error": "paper",
+    "message_id": null,
+    "reserved_at": "2026-12-29T06:01:13.615316+00:00",
+    "sent_at": "2026-12-29T06:01:13.615316+00:00",
+    "setup_id": "dbe29a10ae92",
+    "setup_type": "pullback_continuation",
+    "status": "sent"
    }
   ],
   "consecutive_data_failures": 0,
   "failure_alert_sent_for": [],
-  "last_sent_at": "2026-12-29T05:35:38.869664+00:00",
+  "last_sent_at": "2026-12-29T06:01:13.615316+00:00",
   "seen_setup_ids": [
    "8521d279602e",
    "438b89f071de",
    "f75d3ec276f9",
-   "9092d093bc3b"
+   "9092d093bc3b",
+   "dbe29a10ae92"
   ],
   "session_date": "2026-12-29"
  },
- "updated_at": "2026-12-29T05:55:40.174121+00:00"
+ "updated_at": "2026-12-29T06:01:14.119037+00:00"
 }
