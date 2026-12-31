@@ -1,24 +1,11 @@
 {
  "extra": {
-  "last_slot": 1798698900,
-  "last_slot_lag_s": 38,
-  "last_slot_run": "8492a45dfb"
+  "last_slot": 1798699200,
+  "last_slot_lag_s": 48,
+  "last_slot_run": "25b521d0f9"
  },
- "run_id": "8492a45dfb",
+ "run_id": "25b521d0f9",
  "runs": [
-  {
-   "alert_action": "none",
-   "bias": "NONE",
-   "fetched": false,
-   "in_session": false,
-   "notes": [
-    "outside session window (or market closed): no fetch, record only"
-   ],
-   "run_id": "fd66d13b75",
-   "started_at": "2026-12-29T21:35:36.849901+00:00",
-   "state": "SKIPPED",
-   "validation": {}
-  },
   {
    "alert_action": "none",
    "bias": "NONE",
@@ -5321,6 +5308,20 @@
     "1h": "XAU/USD@1h: 32/33 candles forming dropped=1 age=2138s fresh=True",
     "5m": "XAU/USD@5m: 60/60 candles age=38s fresh=True"
    }
+  },
+  {
+   "alert_action": "paper",
+   "bias": "UP",
+   "fetched": true,
+   "in_session": true,
+   "notes": [],
+   "run_id": "25b521d0f9",
+   "started_at": "2026-12-31T06:40:48.401067+00:00",
+   "state": "SETUP_QUALIFIED",
+   "validation": {
+    "1h": "XAU/USD@1h: 32/33 candles forming dropped=1 age=2448s fresh=True",
+    "5m": "XAU/USD@5m: 60/60 candles age=48s fresh=True"
+   }
   }
  ],
  "schema": 1,
@@ -5335,15 +5336,26 @@
     "setup_id": "79b2ec13a3df",
     "setup_type": "pullback_continuation",
     "status": "sent"
+   },
+   {
+    "direction": "UP",
+    "error": "paper",
+    "message_id": null,
+    "reserved_at": "2026-12-31T06:40:48.603417+00:00",
+    "sent_at": "2026-12-31T06:40:48.603417+00:00",
+    "setup_id": "71115138a294",
+    "setup_type": "pullback_continuation",
+    "status": "sent"
    }
   ],
   "consecutive_data_failures": 0,
   "failure_alert_sent_for": [],
-  "last_sent_at": "2026-12-31T06:01:17.219705+00:00",
+  "last_sent_at": "2026-12-31T06:40:48.603417+00:00",
   "seen_setup_ids": [
-   "79b2ec13a3df"
+   "79b2ec13a3df",
+   "71115138a294"
   ],
   "session_date": "2026-12-31"
  },
- "updated_at": "2026-12-31T06:35:38.912985+00:00"
+ "updated_at": "2026-12-31T06:40:49.206889+00:00"
 }
